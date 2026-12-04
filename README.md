@@ -35,6 +35,9 @@ qidian-review-skill/
 
 ## 三种部署方式
 
+> 不想 clone？直接下整包：
+> [qidian-review-skill-v1.0.0.zip](https://github.com/ww00601087/qidian-review-skill/releases/download/v1.0.0/qidian-review-skill-v1.0.0.zip)（约 14KB，解压后下面三种方式照样适用）
+
 ### 方式一：放进技能的 skills 目录（最省事）
 
 把 `skills/qidian-review-editor/` 整个文件夹复制到你的 AI 工具的技能目录：
